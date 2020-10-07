@@ -1,0 +1,3 @@
+El miércoles 30 de septiembre se realizó la capacitación sobre introducción a la visión computacional donde se entregó la misión semanal que fue sobre 
+implementar un sistema de detección por color para poder detectar un pato en el simulador de Duckietown. Gracias a lo visto en esta capacitación y al horario de consultas, el desafío fue más o menos sencillo de realizar, siendo la única dificultad, el poder encontrar el espacio de color correcto del color amarillo del pato del simulador.
+Los aprendizajes que obtuve al realizar el desafío fueron, el aprender sobre los conceptos de imagen, espacios de colores y sobre el procesamiento básico de imágenes y sobre cómo implementar este procesamiento usando ciertos comandos en python.    
